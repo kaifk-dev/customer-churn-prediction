@@ -1,0 +1,42 @@
+{
+  "rows": 7043,
+  "churn_rate_pct": 26.54,
+  "missing_total_charges": 11,
+  "contract_churn_pct": {
+    "Month-to-month": 42.71,
+    "One year": 11.27,
+    "Two year": 2.83
+  },
+  "payment_churn_pct": {
+    "Electronic check": 45.29,
+    "Mailed check": 19.11,
+    "Bank transfer (automatic)": 16.71,
+    "Credit card (automatic)": 15.24
+  },
+  "service_churn_pct": {
+    "InternetService": {
+      "DSL": 18.96,
+      "Fiber optic": 41.89,
+      "No": 7.4
+    },
+    "OnlineSecurity": {
+      "No": 41.77,
+      "No internet service": 7.4,
+      "Yes": 14.61
+    },
+    "TechSupport": {
+      "No": 41.64,
+      "No internet service": 7.4,
+      "Yes": 15.17
+    },
+    "StreamingTV": {
+      "No": 33.52,
+      "No internet service": 7.4,
+      "Yes": 30.07
+    }
+  },
+  "median_tenure_retained": 38.0,
+  "median_tenure_churned": 10.0,
+  "median_monthly_retained": 64.42500000000001,
+  "median_monthly_churned": 79.65
+}
